@@ -47,6 +47,6 @@ MP3 files unchanged. Playback aligns attacks, shifts pitch and blends both sets.
 
 Generated instruments
 generated/*.wav are original synthesized samples rendered by
-scripts/generate-samples.ts with Bun. No third-party recordings were used
+scripts/instruments/generate-samples.ts with Bun. No third-party recordings were used
 in these files. The bank includes plucked strings, upright bass, celesta, marimba,
 frame drum, goblet drum and woodblock strokes.
