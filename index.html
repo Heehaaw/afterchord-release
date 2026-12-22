@@ -3,10 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e191b">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./afterchord-180.png">
   <link rel="icon" href="./afterchord.svg">
   <title>Afterchord · Somewhere between noise and harmony.</title>
-  <script type="module" crossorigin src="./assets/index-CmFdCumq.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BRmMSB4k.css">
+  <script type="module" crossorigin src="./assets/index-Ds1AHa61.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DBixveOS.css">
 </head>
-<body><div id="root"></div><div id="offline" role="status"></div></body>
+<body>
+  <div id="root"></div>
+  <div class="offline-actions">
+    <span id="offline" role="status"></span>
+    <button id="install" hidden>Install Afterchord</button>
+  </div>
+  <div id="update" role="status" hidden>
+    New version available
+    <button id="reload">Reload to update</button>
+    <button id="later">Later</button>
+  </div>
+</body>
 </html>
