@@ -5,6 +5,7 @@
   "description": "Continuous generative music with a changing ensemble and landscape.",
   "start_url": "./",
   "scope": "./",
+  "categories": ["music", "entertainment"],
   "display": "standalone",
   "background_color": "#0e191b",
   "theme_color": "#0e191b",

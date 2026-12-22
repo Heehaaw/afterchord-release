@@ -1,5 +1,5 @@
 {
-  "version": "v1.11.0",
+  "version": "v1.12.0",
   "files": {
     "LICENSE.txt": "da9fcb4bd113d74b68f73a9530d752f43fafec35fa5d390d94f30d4cdfbe3fce",
     "afterchord-echo-180.png": "8990c78d427ad2e9046557ce053da294077af99d513447278c77c58c0ff275a7",
@@ -7,7 +7,7 @@
     "afterchord-echo-512.png": "92b22ca63f3a5e331c3b023c690e5678b69197d66208ef036d24bd9b41521380",
     "afterchord.svg": "1e3f666375ac91df2b77ef9e0cb30fdb2c560bc9c606f5a7e06a41f0948079f0",
     "assets/index-5bHohy4H.css": "7d8bfd4a8273e7677a1ef71b6731560e233c26b2af1d6ce21cad0f980cfb6c5c",
-    "assets/index-BMzrLzWD.js": "04989798a520a55e2ac35a17d008f17595707210f2b0cb85e8b07e70962fe566",
+    "assets/index-BguL3jHd.js": "f290fbbe6decde72b8d6e19b827ee55175487ec1855af407b08ec7a372a428fe",
     "assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2": "447c49583b1b735cc6f566151db1d24354cec41076c55dd98455cfbde9e806c1",
     "assets/manrope-greek-wght-normal-DYTlBpHj.woff2": "e507c109c31789b33994646b457ee288639324516357250607c9b1398186e069",
     "assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2": "2f7335119075b2079f1d882530bbc18728461612bf90743203d73a74a48f4d9b",
@@ -15,8 +15,8 @@
     "assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2": "dbf64d973b3987844df30992c93f47d24ac8935ee8c9b1e320942aeb1b367703",
     "assets/newsreader-latin-400-normal-BFBkh4jY.woff2": "e66067814f1c672d33a457e4f4d102c818b481420e2234cf685ebdbf2f443904",
     "assets/newsreader-latin-400-normal-gRTjlS2D.woff": "76e600318cebb11dd31d917fe621d2b79cfa4be0830d035fcb125f9db44e69c9",
-    "index.html": "337cb8687f9d00c3a0f9fd213259025efdc3ba35d303e0f7c949a5ad9e06bec0",
-    "manifest.webmanifest": "a18a39ec434b38fc20e01de160507a224008bf2bb99724b6f12a0e9b562d3bed",
+    "index.html": "b8f2eec90a2d30a799c5f02dcd5e9668e4c11bc792678221da3d7148926ce03c",
+    "manifest.webmanifest": "db69ef7d9cccd71d90edbccb1f783e70b06989e21acbde7586dcf209774f00e1",
     "notices.txt": "2f3b8b75e5b35c837770498a15902326d0f358c5546468c002c3145ef5ebbadc",
     "samples/credits.txt": "2f41435dd642c491830a8518d48b8dfce34e119c2d68e1857d9a413fd5a25986",
     "shadcn-license.txt": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
@@ -39,5 +39,5 @@
     "samples/voice-a123f9d9ccbed177.bin": "a123f9d9ccbed177c1766edc1251b581439e9b7e5bf387f348b021e89adfbc14",
     "samples/index.json": "3f63e3a3f85c07fd8b60784640bfa2da3e0278fab5995a546dba70b7bad9eefe"
   },
-  "revision": "50a4aac69c36800902ef323330c31b637ea03464"
+  "revision": "d00ac690d7f2e0af1fca7f57afddeb622a0fe8e6"
 }
