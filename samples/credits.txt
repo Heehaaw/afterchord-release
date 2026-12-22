@@ -57,3 +57,11 @@ generated/*.wav are original synthesized samples rendered by
 scripts/instruments/generate-samples.ts with Bun. No third-party recordings were used
 in these files. The bank includes plucked strings, upright bass, celesta, marimba,
 frame drum, goblet drum and woodblock strokes.
+
+Jazz brushes — brush/*.wav
+Swirly Drums v1.104 by Karoryfer Samples, CC0 1.0
+https://github.com/sfzinstruments/karoryfer.swirly-drums/tree/v1.104
+https://creativecommons.org/publicdomain/zero/1.0/
+Dry takes rr1 and rr2 from Samples/: marching_kick vl6 reso, snare_main vl4 top,
+snare_stir dl2, hat_foot vl3, ride vl4, tom_mhi vl4 and tom_floor vl4.
+Trimmed, faded, normalized and resampled to mono 32 kHz. Sweeps use shaped excerpts.
