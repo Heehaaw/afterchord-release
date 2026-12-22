@@ -1,0 +1,52 @@
+Piano
+Salamander Grand Piano V3 by Alexander Holm
+https://archive.org/details/SalamanderGrandPianoV3
+MP3 recordings from https://github.com/tambien/Piano/tree/master/audio
+Selected velocity layers 3 and 6.
+
+Cello
+Real Cello Notes by flcellogrl, Freesound 12408
+https://freesound.org/people/flcellogrl/sounds/12408/
+Edited samples from nbrosowsky, tonejs-instruments
+https://github.com/nbrosowsky/tonejs-instruments
+https://github.com/nbrosowsky/tonejs-instruments/blob/master/sample-source-info.txt
+
+Both libraries identify their samples as Creative Commons Attribution 3.0.
+https://creativecommons.org/licenses/by/3.0/
+The selected MP3s are unchanged. Playback applies level adjustment, pitch
+shifts, envelopes, filtering, stereo placement and reverberation.
+
+Voice and bongos — CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Local WAV excerpts prepared from Freesound high-quality MP3 previews.
+High-pass filtered and normalized. Vocal notes were tuned and crossfaded
+for looping. Bongo hits were separated and faded at the ends.
+
+Female Vocal Single Notes by owstu
+voice/57.wav  https://freesound.org/people/owstu/sounds/508328/
+voice/60.wav  https://freesound.org/people/owstu/sounds/628801/
+voice/62.wav  https://freesound.org/people/owstu/sounds/628796/
+voice/67.wav  https://freesound.org/people/owstu/sounds/628800/
+voice/73.wav  https://freesound.org/people/owstu/sounds/555984/
+
+Bongo martillo individual hits by KJose
+bongo/*.wav   https://freesound.org/people/KJose/sounds/620241/
+
+Man Sings "Looo" by maurolupo (CC0 1.0)
+voice/male57.wav  https://freesound.org/people/maurolupo/sounds/213258/
+Sustained vowel excerpt, filtered, tuned to A3 and crossfaded for looping.
+
+Acoustic and electric guitar — CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+Edited samples from nbrosowsky, tonejs-instruments
+https://github.com/nbrosowsky/tonejs-instruments/tree/master/samples/guitar-acoustic
+https://github.com/nbrosowsky/tonejs-instruments/tree/master/samples/guitar-electric
+Acoustic source: quartertone, Freesound 11573, Classical Guitar Multisampled.
+Electric source: University of Iowa Electronic Music Studios.
+MP3 files unchanged. Playback aligns attacks, shifts pitch and blends both sets.
+
+Generated instruments
+generated/*.wav are original synthesized samples rendered by
+scripts/generate-samples.ts with Bun. No third-party recordings were used
+in these files. The bank includes plucked strings, upright bass, celesta, marimba,
+frame drum, goblet drum and woodblock strokes.
