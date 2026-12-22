@@ -1,32 +1,46 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0e191b">
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="apple-touch-icon" href="./afterchord-echo-180.png">
-  <link rel="icon" type="image/svg+xml" sizes="any" href="./afterchord.svg">
-  <title>Afterchord · Somewhere between noise and harmony.</title>
-  <script type="module" crossorigin src="./assets/index-BR7p7FyK.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-LtxdeFnC.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0e191b">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="apple-touch-icon" href="./afterchord-echo-180.png">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="./afterchord.svg">
+    <style>#startup{z-index:100;color:#f7f3e8;background:#0e191b;place-content:center;justify-items:center;gap:12px;font:28px Georgia,serif;display:grid;position:fixed;inset:0}#startup small{color:#ffc997;font:14px system-ui,sans-serif}</style>
+    <title>Afterchord · Somewhere between noise and harmony.</title>
+  <script type="module" crossorigin src="./assets/index-BMzrLzWD.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-5bHohy4H.css">
 </head>
 <body>
-  <div id="root"></div>
-  <div class="offline-actions">
+<p id="browser-notice" role="note">Afterchord supports only Chromium-based browsers. For best results, use Chrome, Edge or Brave.</p>
+<script>
+    // Keep the notice available even if the browser cannot start the player.
+    const brands = navigator.userAgentData?.brands
+    document.getElementById("browser-notice").hidden = brands?.length
+        ? brands.some(item => item.brand === "Chromium")
+        : /\b(?:Chrome|HeadlessChrome|Chromium)\//.test(navigator.userAgent)
+</script>
+<div id="startup" role="status">
+    <img src="./afterchord.svg" width="64" height="64" alt="">
+    Afterchord
+    <small>Loading…</small>
+</div>
+<div id="root"></div>
+<div class="offline-actions">
     <span id="offline" role="status"></span>
     <button id="install" hidden>Install Afterchord</button>
-  </div>
-  <div id="downloading" role="status" hidden>Downloading update…</div>
-  <div id="update" role="status" hidden>
+</div>
+<div id="downloading" role="status" hidden>Downloading update…</div>
+<div id="update" role="status" hidden>
     <strong>New version available</strong>
     <button id="reload">
-      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21 12a9 9 0 1 1-3-6.7L21 8m0-6v6h-6"/>
-      </svg>
-      Reload to update
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 1 1-3-6.7L21 8m0-6v6h-6"/>
+        </svg>
+        Reload to update
     </button>
     <button id="later">Later</button>
-  </div>
+</div>
 </body>
 </html>

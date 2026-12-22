@@ -1,12 +1,13 @@
 {
-  "version": "v1.10.0",
+  "version": "v1.11.0",
   "files": {
+    "LICENSE.txt": "da9fcb4bd113d74b68f73a9530d752f43fafec35fa5d390d94f30d4cdfbe3fce",
     "afterchord-echo-180.png": "8990c78d427ad2e9046557ce053da294077af99d513447278c77c58c0ff275a7",
     "afterchord-echo-192.png": "8ee8a9c8d4fefd0da504a27f08d7e9d7c8e39523c9dda81229a6d223311c0ca4",
     "afterchord-echo-512.png": "92b22ca63f3a5e331c3b023c690e5678b69197d66208ef036d24bd9b41521380",
     "afterchord.svg": "1e3f666375ac91df2b77ef9e0cb30fdb2c560bc9c606f5a7e06a41f0948079f0",
-    "assets/index-BR7p7FyK.js": "6486cb5b26d6d81c69332a65fbf6de82123002c477a2467ba954a2919b2e5a5b",
-    "assets/index-LtxdeFnC.css": "cc409745085ecdccdf0ae5f6de73780ebc42850ef9505d7f7ad355dfa2bea02f",
+    "assets/index-5bHohy4H.css": "7d8bfd4a8273e7677a1ef71b6731560e233c26b2af1d6ce21cad0f980cfb6c5c",
+    "assets/index-BMzrLzWD.js": "04989798a520a55e2ac35a17d008f17595707210f2b0cb85e8b07e70962fe566",
     "assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2": "447c49583b1b735cc6f566151db1d24354cec41076c55dd98455cfbde9e806c1",
     "assets/manrope-greek-wght-normal-DYTlBpHj.woff2": "e507c109c31789b33994646b457ee288639324516357250607c9b1398186e069",
     "assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2": "2f7335119075b2079f1d882530bbc18728461612bf90743203d73a74a48f4d9b",
@@ -14,10 +15,10 @@
     "assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2": "dbf64d973b3987844df30992c93f47d24ac8935ee8c9b1e320942aeb1b367703",
     "assets/newsreader-latin-400-normal-BFBkh4jY.woff2": "e66067814f1c672d33a457e4f4d102c818b481420e2234cf685ebdbf2f443904",
     "assets/newsreader-latin-400-normal-gRTjlS2D.woff": "76e600318cebb11dd31d917fe621d2b79cfa4be0830d035fcb125f9db44e69c9",
-    "index.html": "3267bffeb2b791e3b0ca9957cebf341306bdfff5da4c41b26f80781ab9c7aa36",
+    "index.html": "337cb8687f9d00c3a0f9fd213259025efdc3ba35d303e0f7c949a5ad9e06bec0",
     "manifest.webmanifest": "a18a39ec434b38fc20e01de160507a224008bf2bb99724b6f12a0e9b562d3bed",
-    "notices.txt": "7eeb033ee0dc45bbba68c46b97d5e38b0988d41243486b6cdfa82020f2be1501",
-    "samples/credits.txt": "e73cb56b61246636249581d54293778a08c525d1e53f25ad26695e5dbc489c23",
+    "notices.txt": "2f3b8b75e5b35c837770498a15902326d0f358c5546468c002c3145ef5ebbadc",
+    "samples/credits.txt": "2f41435dd642c491830a8518d48b8dfce34e119c2d68e1857d9a413fd5a25986",
     "shadcn-license.txt": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
     "samples/bongo-f55074926db981e9.bin": "f55074926db981e9c215f3fd149c513465587b53fc22770e58bf5ec68d1588c7",
     "samples/cello-00fe578a443cc504.bin": "00fe578a443cc504fd6884c4048ad2699789c9bae94f3ab632ed7c76c5e2f4e6",
@@ -35,8 +36,8 @@
     "samples/piano4-ea58655c67fbfc44.bin": "ea58655c67fbfc44b7b7c4f2ccfd95f1437f5d8da0984872a81ae8ec5fe0bbc3",
     "samples/piano5-8f75516c5326afb7.bin": "8f75516c5326afb76e092ff82c4060235ee689c45a5ab7dfef5f2283aa619f0a",
     "samples/piano6-0c55df76444c3849.bin": "0c55df76444c3849b6e095b73592b3ffeda07053a9f08789fd096bbb81abdfad",
-    "samples/voice-b833d96b54cffb46.bin": "b833d96b54cffb46fc42de5f4751c2330166206bbb27a19c78c8dca3c0a55f54",
-    "samples/index.json": "c783e0256e66cdff60e0612512124dbb94072f51d79731ed96e6d5ed418f24fa"
+    "samples/voice-a123f9d9ccbed177.bin": "a123f9d9ccbed177c1766edc1251b581439e9b7e5bf387f348b021e89adfbc14",
+    "samples/index.json": "3f63e3a3f85c07fd8b60784640bfa2da3e0278fab5995a546dba70b7bad9eefe"
   },
-  "revision": "bc21be71f97102ebb2e624186042d587086a70e4"
+  "revision": "50a4aac69c36800902ef323330c31b637ea03464"
 }

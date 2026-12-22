@@ -1,0 +1,60 @@
+Afterchord Noncommercial License 1.0.0
+Copyright 2026 Jan Milota
+LicenseRef-Afterchord-Noncommercial-1.0.0
+
+Free for private listening and other non-commercial use.
+Public playback requires a separate license, even at a free event.
+
+What you can do for free
+
+Jan Milota grants you a non-exclusive, worldwide, royalty-free license
+to download, install and run Afterchord for non-commercial purposes,
+including private listening, personal study and experimentation.
+You may use the player offline, save mixes, share mix codes and run
+the speaker on a private network for these purposes.
+
+You may give others the complete, unchanged standalone player for free
+for their own non-commercial use. Keep this license, the copyright
+notices and all third-party credits intact. Each recipient receives
+permission directly from Jan Milota under these terms.
+
+When you need a separate license
+
+Get a separate written agreement with Jan Milota before using Afterchord
+commercially or playing its music in public. This applies to live playback
+and recordings of the output, to the extent Jan Milota holds the relevant
+rights. It applies whichever player or device you use.
+
+Public playback includes playing music for customers, visitors or an
+audience, for example in a cafe, shop, hotel, gallery or event space.
+It also includes broadcasting or streaming the music to the public.
+Charging no admission does not make a public event private.
+
+Commercial use means use primarily intended for commercial advantage
+or payment. Examples include offering a paid music service, bundling
+Afterchord with a product for sale or using its music in advertising.
+The purpose of the use matters, regardless of who operates the player.
+
+For public playback, commercial licensing or help with deployment,
+contact Jan Milota at janek@milotu.net. The parties agree on the scope
+and any fees in writing before use begins.
+
+Scope and other rights
+
+These terms cover only the rights Jan Milota can grant in Afterchord.
+They do not grant permission to redistribute modified players, publish
+the server software or sublicense Afterchord. Separate written agreements
+govern the uses they expressly cover.
+
+Third-party recordings, fonts and software remain under their own licenses.
+Nothing here limits your rights under those licenses. The web player
+includes notices.txt. The standalone player embeds the same notices.
+You may need separate permission from other rights holders.
+
+These terms do not limit copyright exceptions, other uses that require
+no permission, or rights that applicable law does not allow you to waive.
+
+Warranty and liability
+
+To the extent permitted by law, Afterchord is provided as is, without
+warranty. Jan Milota is not liable for damages arising from its use.

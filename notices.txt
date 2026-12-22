@@ -36,6 +36,13 @@ Man Sings "Looo" by maurolupo (CC0 1.0)
 voice/male57.wav  https://freesound.org/people/maurolupo/sounds/213258/
 Sustained vowel excerpt, filtered, tuned to A3 and crossfaded for looping.
 
+Male bass and Deep voice — voice/male48.wav and voice/deep36.wav
+VocalSet: A Singing Voice Dataset by Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo
+https://doi.org/10.5281/zenodo.1442513
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+VocalSet11.zip, m8_long_straight_a.wav and m8_long_straight_o.wav.
+Male bass uses a filtered, tuned and crossfaded C3 excerpt. Deep voice blends that recording with resynthesized vowel harmonics at C2 and a quiet subharmonic.
+
 Acoustic and electric guitar — CC BY 3.0
 https://creativecommons.org/licenses/by/3.0/
 Edited samples from nbrosowsky, tonejs-instruments
