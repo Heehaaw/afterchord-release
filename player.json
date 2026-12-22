@@ -1,5 +1,5 @@
 {
-  "version": "v1.16.0",
+  "version": "v1.17.0",
   "files": {
     "LICENSE.txt": "da9fcb4bd113d74b68f73a9530d752f43fafec35fa5d390d94f30d4cdfbe3fce",
     "afterchord-echo-180.png": "8990c78d427ad2e9046557ce053da294077af99d513447278c77c58c0ff275a7",
@@ -40,5 +40,5 @@
     "samples/voice-a123f9d9ccbed177.bin": "a123f9d9ccbed177c1766edc1251b581439e9b7e5bf387f348b021e89adfbc14",
     "samples/index.json": "636039db1dfcf7cd04f8f417288344df952f18bf2ab0b987ddca3e461e96252a"
   },
-  "revision": "a3d80ec93e745a04aa808ac5100295b43a06aca0"
+  "revision": "8a24acabeef85d8922d29b67a792185fab67d747"
 }
