@@ -1,5 +1,5 @@
 {
-  "version": "v1.21.0",
+  "version": "v1.22.0",
   "files": {
     "LICENSE.txt": "da9fcb4bd113d74b68f73a9530d752f43fafec35fa5d390d94f30d4cdfbe3fce",
     "afterchord-echo-180.png": "8990c78d427ad2e9046557ce053da294077af99d513447278c77c58c0ff275a7",
@@ -7,7 +7,7 @@
     "afterchord-echo-512.png": "92b22ca63f3a5e331c3b023c690e5678b69197d66208ef036d24bd9b41521380",
     "afterchord.svg": "1e3f666375ac91df2b77ef9e0cb30fdb2c560bc9c606f5a7e06a41f0948079f0",
     "assets/index-CXmWNlBE.css": "350a7c3a314abe7c1838cc9cdf6eb43d974b9bc9ed3dc2ff11b401350335f064",
-    "assets/index-Cz4LskId.js": "02d00f6574898f92ddaa75327e726868b0c01b25a8cdbf9d956fbbf84d5a817f",
+    "assets/index-D9kChlEh.js": "4120e3b37fe817e166a12abc2e3a0177a233f90e7b1c01d61af6aeccd6c67911",
     "assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2": "447c49583b1b735cc6f566151db1d24354cec41076c55dd98455cfbde9e806c1",
     "assets/manrope-greek-wght-normal-DYTlBpHj.woff2": "e507c109c31789b33994646b457ee288639324516357250607c9b1398186e069",
     "assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2": "2f7335119075b2079f1d882530bbc18728461612bf90743203d73a74a48f4d9b",
@@ -15,7 +15,7 @@
     "assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2": "dbf64d973b3987844df30992c93f47d24ac8935ee8c9b1e320942aeb1b367703",
     "assets/newsreader-latin-400-normal-BFBkh4jY.woff2": "e66067814f1c672d33a457e4f4d102c818b481420e2234cf685ebdbf2f443904",
     "assets/newsreader-latin-400-normal-gRTjlS2D.woff": "76e600318cebb11dd31d917fe621d2b79cfa4be0830d035fcb125f9db44e69c9",
-    "index.html": "1774f2925691ec4caa231a06856c10b0e823ecd6cafa707ef64a5f433050fbba",
+    "index.html": "65dcb3b104828600b72f1be12d7b5c080f8199f101faedbc6d2e2608f653cec3",
     "manifest.webmanifest": "db69ef7d9cccd71d90edbccb1f783e70b06989e21acbde7586dcf209774f00e1",
     "notices.txt": "74966bf6be9ae6a253d1e5b4bc36da0e145838d53bdb4803449923d66ba975cb",
     "samples/credits.txt": "5d1dd85aedb21db2df7e04dec162fdc923fedd0910bc6cc9586d7004a15a4638",
@@ -40,5 +40,5 @@
     "samples/voice-a123f9d9ccbed177.bin": "a123f9d9ccbed177c1766edc1251b581439e9b7e5bf387f348b021e89adfbc14",
     "samples/index.json": "636039db1dfcf7cd04f8f417288344df952f18bf2ab0b987ddca3e461e96252a"
   },
-  "revision": "59a7845fe6dc5c0b80e3dedcdc359127e4e50808"
+  "revision": "95ee9f735ab8d1eeddcf1e3d25e15b4830af91c0"
 }
